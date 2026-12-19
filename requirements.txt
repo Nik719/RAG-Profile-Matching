@@ -1,0 +1,8 @@
+cohere
+chromadb
+openai
+python-dotenv
+pypdf
+python-docx
+jupyter
+ipykernel

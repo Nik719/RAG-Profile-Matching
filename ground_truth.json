@@ -1,0 +1,9 @@
+{
+  "_note": "Draft relevance labels written by Claude from job family and years of experience, not from matcher output. Review before relying on them.",
+  "jd_01.txt": ["resume_15.txt", "resume_22.txt", "resume_26.txt", "resume_30.txt", "Fatima_Khan_Resume.txt"],
+  "jd_02.txt": ["resume_03.txt", "resume_11.txt", "resume_29.txt"],
+  "jd_03.txt": ["resume_04.txt", "resume_12.txt", "resume_21.txt", "resume_28.txt", "resume_31.txt"],
+  "jd_04.txt": ["resume_13.txt", "resume_19.txt", "resume_24.txt"],
+  "jd_05.txt": ["resume_04.txt", "resume_09.txt", "resume_21.txt"],
+  "jd_06.txt": ["resume_03.txt", "resume_11.txt"]
+}

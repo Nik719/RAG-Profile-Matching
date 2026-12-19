@@ -1,0 +1,17 @@
+NAME
+Daniel Kowalczyk
+CONTACT
+Email: daniel.kowalczyk@example.com
+Phone: (555) 010-0183
+SUMMARY
+Backend Developer with 4 years of experience building Node.js and Express services for logistics companies, including shipment tracking and route planning.
+SKILLS
+Node.js, Express, JavaScript, TypeScript, MongoDB, PostgreSQL, Redis, RabbitMQ, Docker, REST APIs, Jest, Git
+EXPERIENCE
+Backend Developer, SwiftRoute Logistics (2021 - Present)
+- Built shipment tracking APIs serving 2 million requests per day.
+- Introduced RabbitMQ queues to process carrier updates reliably.
+Junior Backend Developer, FreightLink (2020 - 2021)
+- Maintained Express services for warehouse inventory.
+EDUCATION
+B.Sc. in Computer Science, Riverside Technical University, 2020

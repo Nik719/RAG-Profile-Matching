@@ -1,0 +1,17 @@
+NAME
+Ingrid Solheim
+CONTACT
+Email: ingrid.solheim@example.com
+Phone: (555) 010-0129
+SUMMARY
+Machine Learning Engineer with 7 years of experience building and deploying deep learning models for healthtech products, mainly medical imaging and patient risk prediction.
+SKILLS
+Python, TensorFlow, PyTorch, scikit-learn, Machine Learning, Computer Vision, SQL, Docker, Kubernetes, MLflow, AWS
+EXPERIENCE
+Senior Machine Learning Engineer, MedVision AI (2020 - Present)
+- Deployed PyTorch imaging models used in 25 clinics.
+- Built an MLflow-based process for training, versioning and monitoring models.
+Machine Learning Engineer, CareSignal Health (2017 - 2020)
+- Developed TensorFlow models to predict patient readmission risk.
+EDUCATION
+M.Sc. in Machine Learning, Northern Coast University, 2017

@@ -1,0 +1,18 @@
+NAME
+Catherine Mbeki
+CONTACT
+Email: catherine.mbeki@example.com
+Phone: (555) 010-0167
+SUMMARY
+Engineering Manager with 10 years of experience in the banking sector, leading teams that build Java and Spring systems for payments and core banking.
+SKILLS
+Java, Spring Boot, Hibernate, Oracle, SQL, Kafka, Microservices, Team Leadership, Hiring, Agile, System Design
+EXPERIENCE
+Engineering Manager, Northgate Bank (2019 - Present)
+- Lead three teams of 18 engineers responsible for payment processing.
+- Oversaw the move of a legacy core banking system to Spring Boot microservices.
+Senior Java Developer, Harbor Trust Bank (2014 - 2019)
+- Developed account and transaction services in Java and Spring.
+- Reduced overnight batch processing time by 35%.
+EDUCATION
+B.Eng. in Software Engineering, Westfield University, 2014

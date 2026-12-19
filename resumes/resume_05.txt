@@ -1,0 +1,16 @@
+NAME
+Tobias Lindqvist
+CONTACT
+Email: tobias.lindqvist@example.com
+Phone: (555) 010-0142
+SUMMARY
+DevOps Engineer with 2 years of experience running containerized workloads on AWS for a SaaS startup. Focused on deployment automation and monitoring.
+SKILLS
+AWS (EC2, EKS, S3), Docker, Kubernetes, Terraform, Helm, GitHub Actions, Linux, Bash, Prometheus, Grafana
+EXPERIENCE
+DevOps Engineer, Cloudberry Apps (2022 - 2024)
+- Moved 15 services from virtual machines to Kubernetes on EKS.
+- Built GitHub Actions pipelines that cut release time from 40 to 12 minutes.
+- Set up Prometheus and Grafana alerts for production services.
+EDUCATION
+B.Sc. in Information Technology, Lakeside University, 2022

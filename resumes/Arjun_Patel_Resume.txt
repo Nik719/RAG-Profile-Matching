@@ -1,0 +1,23 @@
+ARJUN PATEL
+Mobile App Developer (Android)
+arjun.patel@example.com | +91 99250 12121 | Ahmedabad, India
+
+PROFESSIONAL SUMMARY
+Android developer with 5 years of experience shipping consumer apps in Kotlin and Java, with Play Store apps exceeding 1M downloads.
+
+SKILLS
+Kotlin, Java, Android SDK, Jetpack Compose, MVVM, Room, Retrofit, Firebase, Flutter, Git, CI/CD
+
+WORK EXPERIENCE
+Android Developer - AppNexa Labs (2021 - Present)
+- Rebuilt the main app in Jetpack Compose, cutting crash rate by 60%
+- Integrated Firebase analytics and push notifications
+
+Junior Mobile Developer - Swift Softwares (2019 - 2021)
+- Built a Flutter delivery app for a local grocery chain
+
+EDUCATION
+B.E., Computer Engineering, Gujarat Technological University (2019)
+
+CERTIFICATIONS
+- Associate Android Developer (Google)

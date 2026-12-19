@@ -1,0 +1,23 @@
+FATIMA KHAN
+Cloud Data Engineer
+fatima.khan@example.com | +91 98450 90909 | Bengaluru, India
+
+PROFESSIONAL SUMMARY
+Data engineer with 6 years of experience building batch and streaming pipelines and data warehouses on GCP and AWS.
+
+SKILLS
+Python, SQL, Apache Spark, Apache Airflow, Kafka, BigQuery, Snowflake, dbt, AWS Glue, GCP, Data Modeling, ETL
+
+WORK EXPERIENCE
+Data Engineer - Streamline Data Co (2021 - Present)
+- Built Kafka and Spark streaming pipeline processing 5TB per day
+- Migrated warehouse to Snowflake with dbt, saving 25% in cost
+
+ETL Developer - Mindtree (2018 - 2021)
+- Developed Airflow DAGs for 60 daily reporting jobs
+
+EDUCATION
+B.Tech, Information Technology, NIT Calicut (2018)
+
+CERTIFICATIONS
+- Google Professional Data Engineer

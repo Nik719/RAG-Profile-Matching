@@ -1,0 +1,17 @@
+TITLE
+Machine Learning Engineer
+
+COMPANY
+Helix Health Technologies
+
+REQUIRED_SKILLS
+Python, TensorFlow, PyTorch
+
+EXPERIENCE_REQUIRED
+5+ years of experience building and deploying machine learning models
+
+RESPONSIBILITIES
+Develop and deploy deep learning models for clinical and patient-facing products. Build reliable training and inference pipelines. Monitor model performance in production. Work with clinicians and product teams to define requirements.
+
+QUALIFICATIONS
+Strong Python skills and hands-on experience with TensorFlow and PyTorch. Experience with healthcare data and privacy requirements is preferred. Degree in Computer Science, Machine Learning, or a related field.
